@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>寶貝日記 — 隱私權政策</title>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;700&family=Noto+Sans+TC:wght@300;400;500&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --cream: #fdf8f3;
+      --warm-white: #fffcf9;
+      --blush: #f4c5b0;
+      --soft-rose: #e8a090;
+      --deep-rose: #c0604a;
+      --sage: #8aab96;
+      --ink: #2c2218;
+      --mid: #6b5a4e;
+      --light: #b0a090;
+      --border: #ecddd3;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Noto Sans TC', sans-serif;
+      background-color: var(--cream);
+      color: var(--ink);
+      font-weight: 300;
+      line-height: 1.9;
+      font-size: 16px;
+    }
+
+    /* Header */
+    header {
+      background: var(--warm-white);
+      border-bottom: 1px solid var(--border);
+      padding: 56px 24px 48px;
+      text-align: center;
+      position: relative;
+      overflow: hidden;
+    }
+
+    header::before {
+      content: '';
+      position: absolute;
+      top: -60px; left: -60px;
+      width: 220px; height: 220px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #f4c5b055 0%, transparent 70%);
+    }
+
+    header::after {
+      content: '';
+      position: absolute;
+      bottom: -40px; right: -40px;
+      width: 160px; height: 160px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #8aab9633 0%, transparent 70%);
+    }
+
+    .logo-icon {
+      font-size: 48px;
+      display: block;
+      margin-bottom: 16px;
+      animation: float 4s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    header h1 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: clamp(24px, 5vw, 36px);
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.05em;
+      margin-bottom: 8px;
+    }
+
+    header .subtitle {
+      font-size: 13px;
+      color: var(--light);
+      letter-spacing: 0.1em;
+    }
+
+    header .updated {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 6px 18px;
+      background: var(--blush);
+      border-radius: 20px;
+      font-size: 12px;
+      color: var(--deep-rose);
+      font-weight: 500;
+    }
+
+    /* Layout */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+
+    /* TOC */
+    .toc {
+      background: var(--warm-white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      margin-bottom: 48px;
+    }
+
+    .toc h2 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--mid);
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    .toc ol {
+      list-style: none;
+      counter-reset: toc-counter;
+    }
+
+    .toc li {
+      counter-increment: toc-counter;
+      display: flex;
+      align-items: baseline;
+      gap: 10px;
+      padding: 5px 0;
+      border-bottom: 1px dashed var(--border);
+    }
+
+    .toc li:last-child { border-bottom: none; }
+
+    .toc li::before {
+      content: counter(toc-counter, cjk-decimal) ".";
+      font-size: 12px;
+      color: var(--soft-rose);
+      font-weight: 500;
+      min-width: 20px;
+    }
+
+    .toc a {
+      color: var(--mid);
+      text-decoration: none;
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    .toc a:hover { color: var(--deep-rose); }
+
+    /* Sections */
+    section {
+      margin-bottom: 48px;
+      animation: fadeUp 0.6s ease both;
+    }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    section:nth-child(2) { animation-delay: 0.1s; }
+    section:nth-child(3) { animation-delay: 0.15s; }
+    section:nth-child(4) { animation-delay: 0.2s; }
+    section:nth-child(5) { animation-delay: 0.25s; }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--border);
+    }
+
+    .section-num {
+      width: 36px; height: 36px;
+      background: var(--soft-rose);
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+
+    h2 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      letter-spacing: 0.02em;
+    }
+
+    h3 {
+      font-family: 'Noto Serif TC', serif;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--mid);
+      margin: 20px 0 10px;
+    }
+
+    p {
+      font-size: 15px;
+      color: var(--mid);
+      margin-bottom: 14px;
+      line-height: 1.9;
+    }
+
+    ul {
+      list-style: none;
+      margin: 0 0 14px 0;
+      padding: 0;
+    }
+
+    ul li {
+      font-size: 15px;
+      color: var(--mid);
+      padding: 6px 0 6px 24px;
+      position: relative;
+      line-height: 1.8;
+      border-bottom: 1px dotted var(--border);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '✿';
+      position: absolute;
+      left: 0;
+      color: var(--blush);
+      font-size: 13px;
+      top: 8px;
+    }
+
+    /* Highlight box */
+    .highlight-box {
+      background: linear-gradient(135deg, #fff8f5 0%, #f9f4ff 100%);
+      border-left: 4px solid var(--soft-rose);
+      border-radius: 0 12px 12px 0;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+
+    .highlight-box p { margin: 0; font-size: 14px; }
+
+    .sage-box {
+      background: linear-gradient(135deg, #f4faf6 0%, #eef7f2 100%);
+      border-left: 4px solid var(--sage);
+      border-radius: 0 12px 12px 0;
+      padding: 18px 22px;
+      margin: 16px 0;
+    }
+
+    .sage-box p { margin: 0; font-size: 14px; }
+
+    /* External link */
+    a.ext-link {
+      color: var(--deep-rose);
+      text-decoration: underline;
+      text-decoration-color: var(--blush);
+      font-size: 14px;
+      transition: color 0.2s;
+    }
+
+    a.ext-link:hover { color: var(--ink); }
+
+    /* Contact card */
+    .contact-card {
+      background: var(--warm-white);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 28px 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .contact-row {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 15px;
+      color: var(--mid);
+    }
+
+    .contact-row .icon {
+      font-size: 20px;
+      width: 36px;
+      text-align: center;
+    }
+
+    /* Footer */
+    footer {
+      background: var(--warm-white);
+      border-top: 1px solid var(--border);
+      text-align: center;
+      padding: 32px 24px;
+      font-size: 12px;
+      color: var(--light);
+      line-height: 1.8;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <span class="logo-icon">👶</span>
+  <h1>寶貝日記</h1>
+  <p class="subtitle">BABY DIARY — PRIVACY POLICY</p>
+  <div class="updated">最後更新：2026 年 6 月 4 日</div>
+</header>
+
+<div class="container">
+
+  <!-- TOC -->
+  <div class="toc">
+    <h2>目錄</h2>
+    <ol>
+      <li><a href="#s1">簡介</a></li>
+      <li><a href="#s2">資料儲存方式</a></li>
+      <li><a href="#s3">照片存取權限</a></li>
+      <li><a href="#s4">廣告服務（Google AdMob）</a></li>
+      <li><a href="#s5">我們不收集的資訊</a></li>
+      <li><a href="#s6">兒童隱私保護</a></li>
+      <li><a href="#s7">資料安全</a></li>
+      <li><a href="#s8">隱私權政策變更</a></li>
+      <li><a href="#s9">聯絡我們</a></li>
+    </ol>
+  </div>
+
+  <!-- 1 -->
+  <section id="s1">
+    <div class="section-header">
+      <div class="section-num">一</div>
+      <h2>簡介</h2>
+    </div>
+    <p>歡迎使用「寶貝日記」（以下簡稱「本應用程式」）。本應用程式由 <strong>AI Creators</strong> 開發，旨在提供家長記錄寶寶日常生活的便利工具。</p>
+    <p>本隱私權政策說明我們如何處理您在使用本應用程式時的相關資訊。請您仔細閱讀本政策，使用本應用程式即表示您同意本政策的內容。</p>
+  </section>
+
+  <!-- 2 -->
+  <section id="s2">
+    <div class="section-header">
+      <div class="section-num">二</div>
+      <h2>資料儲存方式</h2>
+    </div>
+    <div class="highlight-box">
+      <p>🔒 本應用程式採用「<strong>完全本地儲存</strong>」設計，您的所有資料僅保存於您的手機裝置中，不會上傳至任何雲端或伺服器。</p>
+    </div>
+    <ul>
+      <li>您所輸入的所有寶寶資料（包含文字紀錄、照片等）均儲存於您的手機裝置本地端。</li>
+      <li>本應用程式不會將您的個人資料或寶寶資料上傳至任何伺服器或雲端服務。</li>
+      <li>AI Creators 無法存取、查看或收集您在本應用程式中輸入的任何資料。</li>
+      <li>若您解除安裝本應用程式，所有本地儲存的資料將一併刪除，請自行備份重要資料。</li>
+    </ul>
+  </section>
+
+  <!-- 3 -->
+  <section id="s3">
+    <div class="section-header">
+      <div class="section-num">三</div>
+      <h2>照片存取權限</h2>
+    </div>
+    <p>本應用程式提供從裝置相簿上傳照片的功能，說明如下：</p>
+    <ul>
+      <li>本應用程式僅在您<strong>主動選擇</strong>上傳照片時，存取您裝置的相簿。</li>
+      <li>本應用程式不會自動掃描、收集或上傳您裝置中的任何照片。</li>
+      <li>您所上傳的照片僅儲存於您的裝置本地端，不會傳送至任何外部伺服器。</li>
+      <li>本應用程式<strong>不使用</strong>裝置相機功能。</li>
+    </ul>
+  </section>
+
+  <!-- 4 -->
+  <section id="s4">
+    <div class="section-header">
+      <div class="section-num">四</div>
+      <h2>廣告服務（Google AdMob）</h2>
+    </div>
+    <p>本應用程式使用 <strong>Google AdMob</strong> 提供橫幅廣告，以維持應用程式的持續營運。</p>
+
+    <h3>4.1 AdMob 可能收集的裝置資訊</h3>
+    <ul>
+      <li>廣告識別碼（Advertising ID）</li>
+      <li>裝置類型及作業系統版本</li>
+      <li>IP 位址（用於判斷大略地區位置）</li>
+      <li>廣告互動紀錄</li>
+    </ul>
+
+    <h3>4.2 非個人化廣告</h3>
+    <div class="sage-box">
+      <p>🛡️ 本應用程式採用「<strong>非個人化廣告</strong>」設定。廣告內容不會依據您的個人喜好或行為進行客製化，Google AdMob 亦不會利用您的資料建立個人廣告檔案。</p>
+    </div>
+
+    <h3>4.3 Google 隱私權政策</h3>
+    <p>Google AdMob 的資料處理方式受 Google 隱私權政策規範：</p>
+    <p><a class="ext-link" href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></p>
+  </section>
+
+  <!-- 5 -->
+  <section id="s5">
+    <div class="section-header">
+      <div class="section-num">五</div>
+      <h2>我們不收集的資訊</h2>
+    </div>
+    <p>AI Creators 明確聲明，本應用程式<strong>不會收集</strong>以下資訊：</p>
+    <ul>
+      <li>姓名、電子郵件或任何帳號資訊（本應用程式無帳號系統）</li>
+      <li>電話號碼或通訊錄資料</li>
+      <li>裝置 GPS 位置資訊</li>
+      <li>寶寶的個人健康或成長資料</li>
+      <li>任何敏感個人資訊</li>
+    </ul>
+  </section>
+
+  <!-- 6 -->
+  <section id="s6">
+    <div class="section-header">
+      <div class="section-num">六</div>
+      <h2>兒童隱私保護</h2>
+    </div>
+    <p>本應用程式的使用對象為<strong>家長或監護人</strong>，而非兒童本身。本應用程式不會蒐集 13 歲以下兒童的個人資訊。</p>
+    <p>若您認為本應用程式不當收集了兒童的個人資訊，請立即透過下方聯絡方式告知我們，我們將盡速處理。</p>
+  </section>
+
+  <!-- 7 -->
+  <section id="s7">
+    <div class="section-header">
+      <div class="section-num">七</div>
+      <h2>資料安全</h2>
+    </div>
+    <p>由於所有資料均儲存於您的裝置本地端，資料安全主要取決於您的裝置安全設定。建議您：</p>
+    <ul>
+      <li>為裝置設定螢幕鎖定密碼或生物辨識保護。</li>
+      <li>定期備份重要的寶寶成長紀錄資料。</li>
+      <li>避免在已 Root 的裝置上使用本應用程式。</li>
+    </ul>
+  </section>
+
+  <!-- 8 -->
+  <section id="s8">
+    <div class="section-header">
+      <div class="section-num">八</div>
+      <h2>隱私權政策變更</h2>
+    </div>
+    <p>AI Creators 保留修改本隱私權政策的權利。當本政策有重大變更時，我們將在應用程式內發布更新通知。建議您定期查閱本政策以了解最新資訊。</p>
+    <p>繼續使用本應用程式，即表示您接受修訂後的隱私權政策。</p>
+  </section>
+
+  <!-- 9 -->
+  <section id="s9">
+    <div class="section-header">
+      <div class="section-num">九</div>
+      <h2>聯絡我們</h2>
+    </div>
+    <p>若您對本隱私權政策有任何疑問，請透過以下方式聯絡我們：</p>
+    <div class="contact-card">
+      <div class="contact-row">
+        <span class="icon">🏢</span>
+        <span>開發者：<strong>AI Creators</strong></span>
+      </div>
+      <div class="contact-row">
+        <span class="icon">📧</span>
+        <span>電子郵件：<a class="ext-link" href="mailto:pocky20180407@gmail.com">pocky20180407@gmail.com</a></span>
+      </div>
+      <div class="contact-row">
+        <span class="icon">⏱️</span>
+        <span>我們將於收到來信後，在合理時間內回覆。</span>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  <p>© 2026 AI Creators. 保留所有權利。</p>
+  <p style="margin-top:6px;">本隱私權政策適用於 Google Play 商店上架之「寶貝日記」Android 應用程式。</p>
+</footer>
+
+</body>
+</html>
